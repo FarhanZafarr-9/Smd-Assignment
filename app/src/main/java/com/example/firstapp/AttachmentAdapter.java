@@ -23,7 +23,7 @@ public class AttachmentAdapter extends RecyclerView.Adapter<AttachmentAdapter.At
     private final AttachmentActionListener listener;
 
     public AttachmentAdapter(List<AttachmentLink> links, AttachmentActionListener listener) {
-        this.links = links != null ? links : new ArrayList<>();
+        this.links = links != null ? new ArrayList<>(links) : new ArrayList<>();
         this.listener = listener;
     }
 
